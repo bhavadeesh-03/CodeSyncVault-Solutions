@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "solutions": [
+    {
+      "path": "HackerRank/Python/Easy/sWAP-cASE/Solution.py",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "sWAP cASE",
+        "slug": "swap-case",
+        "difficulty": "Easy",
+        "language": "Python",
+        "url": "https://www.hackerrank.com/challenges/swap-case/copy-from/477980406",
+        "solvedAt": "2026-12-15T10:45:55.000Z",
+        "patterns": [],
+        "topics": [
+          "String"
+        ],
+        "tags": [
+          "String"
+        ]
+      },
+      "solvedAt": "2026-12-15T10:45:55.000Z"
+    }
+  ]
+}
