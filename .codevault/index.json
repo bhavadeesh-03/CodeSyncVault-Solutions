@@ -49,6 +49,26 @@
         "timeComplexity": "O(n)"
       },
       "solvedAt": "2026-12-15T10:48:07.000Z"
+    },
+    {
+      "path": "HackerRank/Python/Easy/String-Split-and-Join/Solution.py",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "String Split and Join",
+        "slug": "python-string-split-and-join",
+        "difficulty": "Easy",
+        "language": "Python",
+        "url": "https://www.hackerrank.com/challenges/python-string-split-and-join/copy-from/477980792",
+        "solvedAt": "2026-12-15T10:50:02.000Z",
+        "patterns": [],
+        "topics": [
+          "String"
+        ],
+        "tags": [
+          "String"
+        ]
+      },
+      "solvedAt": "2026-12-15T10:50:02.000Z"
     }
   ]
 }

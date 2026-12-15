@@ -2,7 +2,7 @@
 
 > Automatically organized, analyzed, and updated by **CodeSyncVault**.
 
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-2-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-0-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-2-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-0-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-3-6e40c9)](docs/AllProblems.md) [![Basic](https://img.shields.io/badge/Basic-0-4c9aff)](docs/Basic.md) [![Easy](https://img.shields.io/badge/Easy-3-2ea44f)](docs/Easy.md) [![Medium](https://img.shields.io/badge/Medium-0-f9a825)](docs/Medium.md) [![Hard](https://img.shields.io/badge/Hard-0-d73a49)](docs/Hard.md) [![Powered by CodeSyncVault](https://img.shields.io/badge/Powered%20by-CodeSyncVault-6e40c9)](https://github.com/vivekkushwahaofficial/CodeSyncVault)
 
 ---
 
@@ -17,9 +17,9 @@
 
 | Metric | Count |
 | --- | ---: |
-| 🏆 Total Solved | 2 |
+| 🏆 Total Solved | 3 |
 | 🔵 Basic | 0 |
-| 🟢 Easy | 2 |
+| 🟢 Easy | 3 |
 | 🟠 Medium | 0 |
 | 🔴 Hard | 0 |
 
@@ -27,10 +27,10 @@
 
 | Difficulty | Progress | Solved |
 | --- | --- | ---: |
-| 🔵 Basic | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/2 |
-| 🟢 Easy | ████████████████████ 100% | 2/2 |
-| 🟠 Medium | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/2 |
-| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/2 |
+| 🔵 Basic | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/3 |
+| 🟢 Easy | ████████████████████ 100% | 3/3 |
+| 🟠 Medium | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/3 |
+| 🔴 Hard | ░░░░░░░░░░░░░░░░░░░░ 0% | 0/3 |
 
 ## 🔥 Coding Activity
 
@@ -46,7 +46,7 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [String](topics/String.md) | 2 |
+| [String](topics/String.md) | 3 |
 | [Math](topics/Math.md) | 1 |
 | [Tree](topics/Tree.md) | 1 |
 
@@ -54,18 +54,19 @@
 
 | Language | Problems |
 | --- | ---: |
-| Python | 2 |
+| Python | 3 |
 
 ## 🌐 Platforms
 
 | Platform | Problems |
 | --- | ---: |
-| HackerRank | 2 |
+| HackerRank | 3 |
 
 ## 🕒 Recently Solved
 
 | Problem | Difficulty | Language | Platform | Date |
 | --- | --- | --- | --- | --- |
+| [String Split and Join](HackerRank/Python/Easy/String-Split-and-Join/README.md) | Easy | Python | HackerRank | 2026-12-15 |
 | [Find a string](HackerRank/Python/Easy/Find-a-string/README.md) | Easy | Python | HackerRank | 2026-12-15 |
 | [sWAP cASE](HackerRank/Python/Easy/sWAP-cASE/README.md) | Easy | Python | HackerRank | 2026-12-15 |
 
