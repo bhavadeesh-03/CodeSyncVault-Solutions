@@ -20,6 +20,35 @@
         ]
       },
       "solvedAt": "2026-12-15T10:45:55.000Z"
+    },
+    {
+      "path": "HackerRank/Python/Easy/Find-a-string/Solution.py",
+      "metadata": {
+        "platform": "HackerRank",
+        "title": "Find a string",
+        "slug": "find-a-string",
+        "difficulty": "Easy",
+        "language": "Python",
+        "url": "https://www.hackerrank.com/challenges/find-a-string/copy-from/476290961",
+        "solvedAt": "2026-12-15T10:48:07.000Z",
+        "patterns": [
+          "Sliding Window"
+        ],
+        "topics": [
+          "String",
+          "Tree",
+          "Math"
+        ],
+        "tags": [
+          "Sliding Window",
+          "String",
+          "Tree",
+          "Math",
+          "Substring"
+        ],
+        "timeComplexity": "O(n)"
+      },
+      "solvedAt": "2026-12-15T10:48:07.000Z"
     }
   ]
 }
