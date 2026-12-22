@@ -69,6 +69,40 @@
         ]
       },
       "solvedAt": "2026-12-15T10:50:02.000Z"
+    },
+    {
+      "path": "LeetCode/C++/easy/Minimum-Deletions-for-At-Most-K-Distinct-Characters/Solution.cpp",
+      "metadata": {
+        "platform": "LeetCode",
+        "title": "Minimum Deletions for At Most K Distinct Characters",
+        "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+        "difficulty": "easy",
+        "language": "C++",
+        "url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/submissions/2222449245/",
+        "tags": [
+          "Hash Table",
+          "String",
+          "Greedy",
+          "Sorting",
+          "Counting",
+          "Hash Map",
+          "Hashing",
+          "Math"
+        ],
+        "solvedAt": "2026-12-22T08:54:34.369Z",
+        "patterns": [
+          "Hash Map",
+          "Greedy",
+          "Sorting"
+        ],
+        "topics": [
+          "Hashing",
+          "String",
+          "Math"
+        ],
+        "spaceComplexity": "O(n)"
+      },
+      "solvedAt": "2026-12-22T08:54:34.369Z"
     }
   ]
 }
